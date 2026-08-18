@@ -1,0 +1,209 @@
+{
+  "app_name": "拼多多",
+  "package_name": "com.xunmeng.pinduoduo",
+  "device_info": {
+    "sn": "FMR0223926019319",
+    "display_size": [
+      0,
+      0
+    ],
+    "is_xcomponent": false,
+    "app_name_en": ""
+  },
+  "steps": [
+    {
+      "index": 1,
+      "description": "1、启动应用 com.xunmeng.pinduoduo.hos",
+      "action": {
+        "action_type": "launch_app",
+        "target": {},
+        "params": {
+          "package_name": "com.xunmeng.pinduoduo.hos",
+          "ability": "EntryAbility"
+        },
+        "normalized_params": {
+          "package_name": "com.xunmeng.pinduoduo.hos",
+          "ability": "EntryAbility"
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 2,
+      "description": "2、快速滑动 Column",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 750,
+          "y": 2048
+        },
+        "params": {
+          "direction": "UP",
+          "velocity_px_s": 436,
+          "distance_px": 1200
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "velocity_px_s": 436,
+          "distance_px": 1200
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 3,
+      "description": "3、双击 Image",
+      "action": {
+        "action_type": "double_click",
+        "target": {
+          "by": "coord",
+          "x": 435,
+          "y": 1746
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 4,
+      "description": "4、快速滑动 Row",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 41,
+          "y": 1967
+        },
+        "params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 3982,
+          "distance_px": 1200
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 3982,
+          "distance_px": 1200
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 5,
+      "description": "5、点击 genericContainer",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "by": "coord",
+          "x": 939,
+          "y": 769
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 6,
+      "description": "6、点击 Image",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "by": "coord",
+          "x": 1083,
+          "y": 957
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 7,
+      "description": "7、快速滑动 GridItem [TODO: 坐标缺失，需补录或手填]",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 0,
+          "y": 2001
+        },
+        "params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 4604,
+          "distance_px": 1200
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 4604,
+          "distance_px": 1200
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 8,
+      "description": "8、快速滑动 Column",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 9,
+          "y": 1918
+        },
+        "params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 2970,
+          "distance_px": 1200
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 2970,
+          "distance_px": 1200
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 9,
+      "description": "9、快速滑动 Image",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 8,
+          "y": 1858
+        },
+        "params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 5617,
+          "distance_px": 1200
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "velocity_px_s": 5617,
+          "distance_px": 1200
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 10,
+      "description": "10、点击 RelativeContainer",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "by": "coord",
+          "x": 126,
+          "y": 2589
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    }
+  ],
+  "created_at": "20260813_142425",
+  "version": "1.0"
+}

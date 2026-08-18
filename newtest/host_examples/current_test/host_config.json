@@ -1,0 +1,10 @@
+{
+  "name": "current_test",
+  "base_class_name": "PerformanceDynamic_changjing",
+  "base_class_import": "perfModel.ResourceUsageCase.offload.changjing.PerformanceDynamic_changjing",
+  "subcase_dir": "base",
+  "case_prefix": "PerformanceDynamic",
+  "default_sn": "",
+  "deploy_root": "perfModel/ResourceUsageCase/offload/changjing",
+  "setenforce_zero": true
+}

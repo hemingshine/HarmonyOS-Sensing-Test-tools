@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat)",
+      "Bash(python3 /tmp/extract.py)",
+      "Bash(python /tmp/extract.py)",
+      "Bash(python3 /tmp/extract2.py)",
+      "Bash(python /tmp/extract2.py)",
+      "Bash(python -c \"import ast,sys,glob,os; fs=glob.glob\\('**/*.py',recursive=True\\); bad=[]; [bad.append\\(f\\) for f in fs if not \\(lambda f:\\(lambda: \\(ast.parse\\(open\\(f,encoding='utf-8'\\).read\\(\\)\\), True\\)[-1]\\)\\(\\) if True else False\\) if False else True]; print\\('total .py:',len\\(fs\\)\\)\")",
+      "Bash(python /tmp/check.py)",
+      "Bash(grep -v \"^\\\\./\\\\.cac/\")",
+      "Bash(python3 -)",
+      "Bash(python -m py_compile \"ui_tree_helper/ui_tree_helper/record/codegen.py\")",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

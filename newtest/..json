@@ -1,0 +1,521 @@
+{
+  "app_name": "拼多多",
+  "package_name": "com.xunmeng.pinduoduo.hos",
+  "device_info": {
+    "sn": "FMR0223926019319",
+    "display_size": [
+      0,
+      0
+    ]
+  },
+  "steps": [
+    {
+      "index": 1,
+      "description": "1、key ",
+      "action": {
+        "action_type": "key",
+        "target": {},
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 2,
+      "description": "2、回到桌面",
+      "action": {
+        "action_type": "home",
+        "target": {},
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 3,
+      "description": "3、点击 确定",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 789,
+          "y": 1716,
+          "by": "coord",
+          "text": "确定"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 4,
+      "description": "4、快速滑动 Grid",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 998,
+          "y": 1838
+        },
+        "params": {
+          "direction": "LEFT",
+          "speed": 3.830631130036266
+        },
+        "normalized_params": {
+          "direction": "LEFT",
+          "speed": 3.830631130036266
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 5,
+      "description": "5、点击 Image",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 818,
+          "y": 1657,
+          "by": "coord"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 6,
+      "description": "6、快速滑动 Image",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 964,
+          "y": 2054
+        },
+        "params": {
+          "direction": "UP",
+          "speed": 5.258676170476786
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "speed": 5.258676170476786
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 7,
+      "description": "7、快速滑动 Column",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 966,
+          "y": 2288
+        },
+        "params": {
+          "direction": "UP",
+          "speed": 3.6773681516275687
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "speed": 3.6773681516275687
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 8,
+      "description": "8、快速滑动 Image",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 921,
+          "y": 2256
+        },
+        "params": {
+          "direction": "UP",
+          "speed": 4.082262596688535
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "speed": 4.082262596688535
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 9,
+      "description": "9、快速滑动 Image",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 1091,
+          "y": 1410
+        },
+        "params": {
+          "direction": "DOWN",
+          "speed": 4.9377097559094
+        },
+        "normalized_params": {
+          "direction": "DOWN",
+          "speed": 4.9377097559094
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 10,
+      "description": "10、快速滑动 GridItem",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 1092,
+          "y": 1336
+        },
+        "params": {
+          "direction": "DOWN",
+          "speed": 4.937229529399881
+        },
+        "normalized_params": {
+          "direction": "DOWN",
+          "speed": 4.937229529399881
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 11,
+      "description": "11、快速滑动 Image",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 1019,
+          "y": 1345
+        },
+        "params": {
+          "direction": "DOWN",
+          "speed": 3.841061215126764
+        },
+        "normalized_params": {
+          "direction": "DOWN",
+          "speed": 3.841061215126764
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 12,
+      "description": "12、点击 Image",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 406,
+          "y": 366,
+          "by": "coord"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 13,
+      "description": "13、快速滑动 genericContainer",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 889,
+          "y": 2074
+        },
+        "params": {
+          "direction": "UP",
+          "speed": 2.2269768645875363
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "speed": 2.2269768645875363
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 14,
+      "description": "14、快速滑动 genericContainer",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 771,
+          "y": 2136
+        },
+        "params": {
+          "direction": "UP",
+          "speed": 2.569836786697364
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "speed": 2.569836786697364
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 15,
+      "description": "15、快速滑动 6-7月产奥利奥可可棒巧克力棒巧克棒散装双心脆威化夹心饼干零食",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 777,
+          "y": 2269
+        },
+        "params": {
+          "direction": "UP",
+          "speed": 2.83636515172058
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "speed": 2.83636515172058
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 16,
+      "description": "16、快速滑动 genericContainer",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 990,
+          "y": 954
+        },
+        "params": {
+          "direction": "DOWN",
+          "speed": 6.465437816495375
+        },
+        "normalized_params": {
+          "direction": "DOWN",
+          "speed": 6.465437816495375
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 17,
+      "description": "17、点击 genericContainer",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 212,
+          "y": 1166,
+          "by": "coord"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 18,
+      "description": "18、快速滑动 Row",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 942,
+          "y": 2205
+        },
+        "params": {
+          "direction": "UP",
+          "speed": 2.9366453949347067
+        },
+        "normalized_params": {
+          "direction": "UP",
+          "speed": 2.9366453949347067
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 19,
+      "description": "19、快速滑动 Image",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 40,
+          "y": 1429
+        },
+        "params": {
+          "direction": "RIGHT",
+          "speed": 1.7970947137662867
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "speed": 1.7970947137662867
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 20,
+      "description": "20、点击 官方旗舰店",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 918,
+          "y": 2591,
+          "by": "coord",
+          "text": "官方旗舰店"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 21,
+      "description": "21、点击 Column",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 1077,
+          "y": 1768,
+          "by": "coord"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 22,
+      "description": "22、点击 Column",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 1095,
+          "y": 1808,
+          "by": "coord"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 23,
+      "description": "23、点击 Stack",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 1128,
+          "y": 2553,
+          "by": "coord"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 24,
+      "description": "24、点击 genericContainer",
+      "action": {
+        "action_type": "tap",
+        "target": {
+          "x": 891,
+          "y": 732,
+          "by": "coord"
+        },
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    },
+    {
+      "index": 25,
+      "description": "25、快速滑动 genericContainer",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 105,
+          "y": 1494
+        },
+        "params": {
+          "direction": "RIGHT",
+          "speed": 2.8060269863966933
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "speed": 2.8060269863966933
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 26,
+      "description": "26、快速滑动 genericContainer",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 60,
+          "y": 1382
+        },
+        "params": {
+          "direction": "RIGHT",
+          "speed": 1.092545971921181
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "speed": 1.092545971921181
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 27,
+      "description": "27、快速滑动 webp",
+      "action": {
+        "action_type": "fling",
+        "target": {
+          "by": "coord",
+          "x": 2,
+          "y": 1747
+        },
+        "params": {
+          "direction": "RIGHT",
+          "speed": 3.687960991315723
+        },
+        "normalized_params": {
+          "direction": "RIGHT",
+          "speed": 3.687960991315723
+        }
+      },
+      "is_redo": false
+    },
+    {
+      "index": 28,
+      "description": "28、回到桌面",
+      "action": {
+        "action_type": "home",
+        "target": {},
+        "params": {},
+        "normalized_params": {}
+      },
+      "is_redo": false
+    }
+  ],
+  "created_at": "20260813_100837",
+  "version": "1.0"
+}

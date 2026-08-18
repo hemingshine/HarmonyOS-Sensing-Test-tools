@@ -1,0 +1,8 @@
+- [User Role](user_role.md) — HarmonyOS UI automation engineer, prefers detailed step-by-step execution with self-verification
+- [Feedback - Work Style](feedback_work_style.md) — Review code BEFORE running; knowledge in project docs not just agent memory; full portability audit; minimal-input workflow
+- [Feedback - HdcSocket Protocol](feedback_hdc_socket.md) — hdc server closes TCP after each command; _send_command must reconnect after target and return active socket
+- [Feedback - Original Preservation](feedback_original_preservation.md) — Originals from changjing/base/ backed up to archive/original/, modifications applied directly in current_test
+- [Feedback - Debug Process](feedback_debug_process.md) — Step-by-step screenshot before fix; only test failing cases; uitest dumpLayout for XComponent coords; byapp data collection after all pass; memory in plugin project dir
+- [Project - Fix Status](project_uitest_fix_status.md) — 8-18 移植性复审 D1-D18：16 项已修/纠正（含删根+debug_test 产物、修 codegen f-string bug、D2/D14 复核非缺陷），仅 D1（hypium 懒导入）暂缓待实机
+- [Reference - Debug Workflow](reference_debug_workflow.md) — Complete 6-phase debug flow: scan, backup, screenshot-debug, verify, byapp data, cleanup
+- [Feedback - No Real-Device Window Safety](feedback_no_realdevice_safety.md) — No real-device window: only docs/paths/annotations; defer code-logic changes (init exports, codegen, import chain) with root cause recorded

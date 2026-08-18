@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ui-tree-helper"
+version = "0.1.0"
+description = "HarmonyOS UI控件树感知与操作工具, 支持Agent自动化测试"
+requires-python = ">=3.10"
+dependencies = [
+    "hmdriver2>=1.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+hypium = [
+    "hypium>=5.1.3",
+]
+
+[tool.setuptools.packages.find]
+include = ["ui_tree_helper*"]

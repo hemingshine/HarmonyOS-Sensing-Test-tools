@@ -1,0 +1,42 @@
+{
+  "com.kuaishou.hmapp": {
+    "app_name_cn": "快手",
+    "app_name_en": "Kuaishou",
+    "is_xcomponent": true,
+    "screen_default": [1260, 2720],
+    "ability": "EntryAbility",
+    "tabbar_coords": {"首页": [126, 2612], "精选": [378, 2612], "+": [630, 2580], "消息": [882, 2612], "我": [1134, 2612]},
+    "popup_texts": [],
+    "home_markers": ["首页", "我"]
+  },
+  "com.xunmeng.pinduoduo.hos": {
+    "app_name_cn": "拼多多",
+    "app_name_en": "Pinduoduo",
+    "is_xcomponent": true,
+    "screen_default": [1260, 2720],
+    "ability": "EntryAbility",
+    "tabbar_coords": {},
+    "popup_texts": [],
+    "home_markers": ["首页", "拼小单"]
+  },
+  "com.ss.android.ugc.aweme": {
+    "app_name_cn": "抖音",
+    "app_name_en": "Douyin",
+    "is_xcomponent": true,
+    "screen_default": [1260, 2720],
+    "ability": "EntryAbility",
+    "tabbar_coords": {},
+    "popup_texts": [],
+    "home_markers": ["首页", "我"]
+  },
+  "com.jd.hm.mall": {
+    "app_name_cn": "京东",
+    "app_name_en": "JD",
+    "is_xcomponent": false,
+    "screen_default": [1260, 2720],
+    "ability": "EntryAbility",
+    "tabbar_coords": {},
+    "popup_texts": ["京东超市，查收返礼", "再看看"],
+    "home_markers": ["首页", "我的"]
+  }
+}

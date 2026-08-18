@@ -1,0 +1,26 @@
+# 失败快照与调试截图（运行产物，不入库）
+fail_snapshots/
+debug_screens/
+screenshots/
+perceive_snapshots/
+debu/snapshots/
+
+# catch_debug 报告
+catch_report_*.json
+
+# 录制状态/停止信号
+*.stop
+*.flag
+recording_active.flag
+stop_recording.flag
+
+# Python 构建产物
+__pycache__/
+*.egg-info/
+*.pyc
+
+# 调试 dump
+debug_layout.json
+
+# CodeAgent 工作目录
+.cac/

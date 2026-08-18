@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "debu"
+version = "0.1.0"
+description = "Self-healing test executor for HarmonyOS UI automation"
+requires-python = ">=3.10"
+dependencies = [
+    "ui-tree-helper>=0.1.0",
+    "hmdriver2>=1.4.0",
+]

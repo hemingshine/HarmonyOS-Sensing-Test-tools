@@ -1,0 +1,3 @@
+# ModelCase_ResourceUsage_OHOS
+
+内存专项测试模型

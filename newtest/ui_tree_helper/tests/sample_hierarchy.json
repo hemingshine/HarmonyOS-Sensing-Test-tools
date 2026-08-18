@@ -1,0 +1,141 @@
+{
+  "attributes": {
+    "type": "Root",
+    "bounds": "[0,0][1080,2400]"
+  },
+  "children": [
+    {
+      "attributes": {
+        "type": "Column",
+        "bounds": "[0,0][1080,2400]",
+        "clickable": "false",
+        "scrollable": "true"
+      },
+      "children": [
+        {
+          "attributes": {
+            "type": "Row",
+            "bounds": "[0,100][1080,250]",
+            "clickable": "false"
+          },
+          "children": [
+            {
+              "attributes": {
+                "type": "Button",
+                "text": "返回",
+                "id": "btn_back",
+                "bounds": "[20,110][100,190]",
+                "clickable": "true"
+              },
+              "children": []
+            },
+            {
+              "attributes": {
+                "type": "Text",
+                "text": "设置",
+                "bounds": "[120,120][500,200]",
+                "clickable": "false"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "type": "Column",
+            "bounds": "[0,260][1080,2400]",
+            "scrollable": "true",
+            "clickable": "false"
+          },
+          "children": [
+            {
+              "attributes": {
+                "type": "Row",
+                "bounds": "[0,280][1080,400]",
+                "clickable": "true"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "type": "Text",
+                    "text": "WLAN",
+                    "bounds": "[40,300][300,380]",
+                    "clickable": "false"
+                  },
+                  "children": []
+                },
+                {
+                  "attributes": {
+                    "type": "Text",
+                    "text": "已连接",
+                    "description": "wifi状态",
+                    "bounds": "[500,300][800,380]",
+                    "clickable": "false"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "attributes": {
+                "type": "Row",
+                "bounds": "[0,410][1080,530]",
+                "clickable": "true"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "type": "Text",
+                    "text": "蓝牙",
+                    "bounds": "[40,430][300,510]",
+                    "clickable": "false"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "attributes": {
+                "type": "Row",
+                "bounds": "[0,540][1080,660]",
+                "clickable": "true"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "type": "Text",
+                    "text": "WLAN",
+                    "bounds": "[40,560][300,640]",
+                    "clickable": "false"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "attributes": {
+                "type": "Button",
+                "text": "确定",
+                "id": "btn_confirm",
+                "bounds": "[340,2200][740,2350]",
+                "clickable": "true",
+                "enabled": "true"
+              },
+              "children": []
+            },
+            {
+              "attributes": {
+                "type": "Button",
+                "text": "取消",
+                "id": "btn_cancel",
+                "bounds": "[340,2350][740,2500]",
+                "clickable": "true"
+              },
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
